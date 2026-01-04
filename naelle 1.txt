@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Titanic</title>
+    <style>
+        /* Style global */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* En-tête principal */
+        h1 {
+            text-align: center;
+            background-color: #003366;
+            color: white;
+            padding: 20px;
+            margin: 0;
+        }
+
+        /* Sous-titres */
+        h2 {
+            color: #003366;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 5px;
+        }
+
+        /* Conteneur central */
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* Texte descriptif */
+        p {
+            line-height: 1.6;
+        }
+
+        /* Image centrée */
+        .poster {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .poster img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <h1>Titanic</h1>
+
+    <div class="container">
+        <p><em>par James Cameron</em></p>
+
+        <h2>Résumé</h2>
+        <p>
+            Titanic est un film dramatique réalisé par James Cameron, sorti en 1997, 
+            qui raconte l'histoire d'amour tragique entre Jack et Rose à bord du célèbre paquebot, 
+            avant son naufrage en 1912.
+        </p>
+
+        <h2><strong>Titanic Poster - Redbubble</strong></h2>
+        <div class="poster">
+            <img src="https://upload.wikimedia.org/wikipedia/en/2/22/Titanic_poster.jpg" alt="Affiche du film Titanic">
+        </div>
+    </div>
+</body>
+</html>
